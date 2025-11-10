@@ -7,7 +7,6 @@ const Login = () => {
   return (
     <div className="min-h-screen w-full gap-24 flex flex-col lg:flex-row items-center justify-center overflow-hidden bg-gradient-to-br from-[#03111c] via-[#052031] to-[#0a2542] px-6 lg:px-20">
       
-      {/* --- Left Section (Robot + Info) --- */}
       <motion.div
         initial={{ opacity: 0, x: -60 }}
         animate={{ opacity: 1, x: 0 }}
@@ -29,7 +28,6 @@ const Login = () => {
         </p>
       </motion.div>
 
-      {/* --- Right Section (Login Card) --- */}
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
@@ -144,7 +142,6 @@ const Login = () => {
         <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-blue-500/20 rounded-full blur-3xl"></div>
       </motion.div>
 
-      {/* Floating Animation */}
       <style jsx>{`
         @keyframes float {
           0%, 100% {

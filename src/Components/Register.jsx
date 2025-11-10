@@ -7,7 +7,6 @@ const Register = () => {
   return (
     <div className="min-h-screen w-full gap-30 flex flex-col lg:flex-row items-center justify-center overflow-hidden bg-gradient-to-br from-[#03111c] via-[#052031] to-[#0a2542] px-6 lg:px-20 py-10 lg:py-0">
       
-      {/* --- Left Section (Robot + Info) --- */}
       <motion.div
         initial={{ opacity: 0, x: -60 }}
         animate={{ opacity: 1, x: 0 }}
@@ -28,7 +27,6 @@ const Register = () => {
         </p>
       </motion.div>
 
-      {/* --- Right Section (Signup Card) --- */}
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
@@ -157,7 +155,6 @@ const Register = () => {
         <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-blue-500/20 rounded-full blur-3xl"></div>
       </motion.div>
 
-      {/* Floating Animation */}
       <style jsx>{`
         @keyframes float {
           0%, 100% {

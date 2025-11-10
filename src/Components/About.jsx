@@ -97,7 +97,6 @@ const About = () => {
               </div>
 
               <div className="relative">
-                {/* ✅ Button */}
                 <button
                   onClick={() => setShowChat(true)}
                   className="relative mt-8 w-full flex items-center justify-between p-4 rounded-2xl 
@@ -105,28 +104,10 @@ const About = () => {
              backdrop-blur-md text-white transition-all duration-300
              cursor-pointer hover:from-cyan-500/50 hover:to-blue-500/50"
                 >
-                  {/* Glowing pulse dot */}
                   <div className="absolute left-3 top-1/2 -translate-y-1/2 w-3 h-3 bg-green-400 rounded-full animate-ping opacity-80"></div>
                   <div className="absolute left-3 top-1/2 -translate-y-1/2 w-2 h-2 bg-green-500 rounded-full"></div>
 
-                  {/* Left Section */}
                   <div className="flex items-center gap-3 pl-6">
-                    {/* <div className="p-2 rounded-full bg-gradient-to-r from-cyan-500 to-blue-500 shadow-[0_0_10px_rgba(0,255,255,0.4)] group-hover:scale-110 transition-transform">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        fill="none"
-        viewBox="0 0 24 24"
-        strokeWidth={2}
-        stroke="white"
-        className="w-5 h-5"
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M12 20h9M12 4h9M4 12h16M4 6h16M4 18h16"
-        />
-      </svg>
-    </div> */}
 
                     <div className="text-left">
                       <span className="block font-semibold text-cyan-300 text-sm md:text-base">
@@ -138,7 +119,6 @@ const About = () => {
                     </div>
                   </div>
 
-                  {/* Right Arrow */}
                   <div className="text-cyan-300 group-hover:text-white transition-all duration-300 pr-2">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
@@ -216,7 +196,6 @@ const About = () => {
             </div>
           </div>
 
-          {/* --- Right Section --- */}
           <div className="space-y-8">
             <div className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-xl rounded-3xl p-8 border border-cyan-500/20 shadow-2xl shadow-cyan-500/10 text-center">
               <h3 className="text-2xl font-bold text-cyan-400 mb-2">Meet Our AI Assistant</h3>
@@ -253,7 +232,6 @@ const About = () => {
       {showChat && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex justify-center items-center z-50 p-4">
           <div className="relative webkit bg-gradient-to-br from-gray-900 to-gray-800 rounded-3xl p-6 border border-cyan-500/30 shadow-2xl shadow-cyan-500/20 w-full max-w-md max-h-[85vh] overflow-hidden">
-            {/* Header */}
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center space-x-3">
                 <div className="relative">
@@ -266,7 +244,6 @@ const About = () => {
                 </div>
               </div>
 
-              {/* Close Button */}
               <button
                 onClick={() => setShowChat(false)}
                 className="cursor-pointer p-2 hover:bg-white/10 rounded-xl transition-all duration-200 group"
@@ -280,9 +257,7 @@ const About = () => {
               </button>
             </div>
 
-            {/* Chat Messages */}
             <div className="no-scrollbar space-y-4 mb-4 max-h-96 overflow-y-auto pr-2">
-              {/* Welcome Message */}
               <div className="flex justify-start">
                 <div className="flex space-x-3 max-w-xs">
                   <div className="w-8 h-8 p-3 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full flex items-center justify-center text-xs font-bold">
@@ -297,7 +272,6 @@ const About = () => {
                 </div>
               </div>
 
-              {/* User Message */}
               <div className="flex justify-end">
                 <div className="bg-gradient-to-r from-cyan-500 to-blue-500 rounded-2xl rounded-tr-none p-4 max-w-xs">
                   <p className="text-white text-sm">Tell me about your services</p>
@@ -305,7 +279,6 @@ const About = () => {
                 </div>
               </div>
 
-              {/* Quick Suggestions */}
               <div className="flex justify-start">
                 <div className="flex space-x-3 max-w-xs">
                   <div className="w-8 h-8 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full flex items-center justify-center text-xs font-bold">
@@ -328,7 +301,6 @@ const About = () => {
               </div>
             </div>
 
-            {/* Typing Indicator */}
             <div className="flex items-center space-x-2 mb-4 text-gray-400">
               <div className="flex space-x-1">
                 <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"></div>
@@ -338,7 +310,6 @@ const About = () => {
               <span className="text-xs">AI is thinking...</span>
             </div>
 
-            {/* Input Area */}
             <div className="relative mt-4">
               <input
                 type="text"
