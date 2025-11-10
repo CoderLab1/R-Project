@@ -5,30 +5,36 @@ import { useState, useEffect } from "react";
 import CompanyMap from "./CompanyMap";
 
 const About = () => {
+
+  const companyAddress = "Main+Bus+Stand,+NH-8,+Power+Supply+Colony,+Manesar,+Gurugram,+Haryana,+122050";
+  const companyLocation = "https://www.google.com/maps/place/Main+Bus+Stand,+NH-8,+Power+Supply+Colony,+Manesar,+Gurugram,+Haryana,+122050";
+  const companyLat = 28.3541;
+  const companyLng = 76.9399;
+
   const contactDetails = [
     {
       icon: <FaMapMarkerAlt className="text-cyan-400 text-lg" />,
-      title: "Full Address",
-      desc: "123 Innovation Drive, Tech Valley\nSan Francisco, CA 94105",
-      link: "https://www.google.com/maps?q=123+Innovation+Drive,+San+Francisco,+CA+94105",
+      title: "Our Location",
+      desc: "Main Bus Stand, NH-8, Power Supply Colony,\nManesar, Gurugram, Haryana, 122050",
+      link: `https://www.google.com/maps?q=${companyLat},${companyLng}`,
     },
     {
       icon: <FaWhatsapp className="text-green-400 text-lg" />,
       title: "WhatsApp",
-      desc: "+1 555 123 4567",
-      link: "https://wa.me/15551234567",
+      desc: "+91 76784 98544",
+      link: "https://wa.me/917678498544?text=Hello%20I%20want%20to%20connect%20with%20you",
     },
     {
       icon: <FaEnvelope className="text-yellow-400 text-lg" />,
       title: "Email Address",
-      desc: "hello@ai-company.com\nsupport@ai-company.com",
-      link: "mailto:hello@ai-company.com",
+      desc: "support@kamarta.in",
+      link: "mailto:support@kamarta.in?subject=Connecting%20with%20Kamarta%20Team&body=Hello%20Kamarta%20Team,%20I%20want%20to%20connect%20with%20you%20regarding%20your%20services.",
     },
     {
       icon: <FaPhoneAlt className="text-blue-400 text-lg" />,
       title: "Office Number",
-      desc: "(555) 123-4567\nToll-Free: 1-800-123-4567",
-      link: "tel:15551234567",
+      desc: "+91 76784 98544",
+      link: "tel:+917678498544",
     },
   ];
 
@@ -71,7 +77,7 @@ const About = () => {
                   <div
                     key={index}
                     className="group bg-[#052031]/60 border border-cyan-500/10 hover:border-cyan-400/40 
-                               rounded-2xl p-4 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,255,255,0.25)]"
+                 rounded-2xl p-4 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,255,255,0.25)]"
                   >
                     <div className="flex items-center space-x-3 mb-2">
                       {item.icon}
@@ -83,10 +89,14 @@ const About = () => {
                         href={item.link}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-gray-300 text-sm leading-relaxed whitespace-pre-line hover:text-cyan-400 transition-colors duration-200 flex items-center gap-2"
+                        className={`text-gray-300 text-sm leading-relaxed whitespace-pre-line transition-colors duration-200 flex items-center gap-2 
+          ${item.title === "WhatsApp" ? "text-green-400 hover:text-green-300" : ""}
+          ${item.title === "Email Address" ? "text-yellow-300 hover:text-yellow-200" : ""}
+          ${item.title === "Our Location" ? "text-cyan-300 hover:text-cyan-200" : ""}`}
                       >
                         {item.desc}
                       </a>
+
                     ) : (
                       <p className="text-gray-300 text-sm leading-relaxed whitespace-pre-line">
                         {item.desc}
@@ -95,6 +105,8 @@ const About = () => {
                   </div>
                 ))}
               </div>
+
+
 
               <div className="relative">
                 <button

@@ -8,9 +8,9 @@ import Register from './Components/Register';
 const App = () => {
   return (
     <div>
-      <About />
-      {/* <Login /> */}
-      {/* <Register /> */}
+      {/* <About /> */}
+      <Login />
+      <Register />
     </div>
   )
 }
